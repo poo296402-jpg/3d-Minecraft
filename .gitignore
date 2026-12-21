@@ -1,0 +1,8 @@
+.venv/
+build/
+dist/
+*.spec
+Main.exe
+__pycache__/
+.idea/
+.vscode/
