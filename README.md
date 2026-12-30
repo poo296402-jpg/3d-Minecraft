@@ -1,7 +1,8 @@
-Inspired by the famous classic: Minecraft, this is the beginning of a 3D mining and building game, developed as a voxel engine in Python, with the use of the ursina library. Unleash your creativity and turn your imaginations into reality, building and mining one block at a time, all while you dash, jump and venture through different terrains, from the snowy-capped mountains to the grasslands! Now you can explore the map with mobs, including Barry the cow, and later Gerald the chicken and Meh the sheep, who follow you around when you're nearby! 
+Inspired by the famous classic: Minecraft, this is the beginning of a 3D mining and building game, developed as a voxel engine in Python, with the use of the ursina library. Unleash your creativity and turn your imaginations into reality, building and mining one block at a time, with the development of a hotbar to store your items. Dash, jump and venture through different terrains, from the snow-capped mountains to the luscious green grasslands, now with improved perlin noise to generate more detailed and natural terrains! Now you can explore the map with mobs, including Barry the cow, and later Gerald the chicken and Meh the sheep, who follow you around when you're nearby. You can also save and load new worlds, ready for your next adventure! 
 
 Controls:
-Use W,A,S,D to move and left-click to mine. Move the mouse to change the camera angle and click F11 to full-screen the window.To exit, press Esc.
+
+Use W,A,S,D to move and left-click to mine. Hold Shift + W to run. Move the mouse to change the camera angle and click F11 to full-screen the window. To exit, press Esc. 
 
 Install instructions:
 
